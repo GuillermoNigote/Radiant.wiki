@@ -1,9 +1,10 @@
 # Breaking your Oaths
 
-Once you are a Knight Radiant you must uphold your oaths or you may lose access to your powers. The following actions will render you an oathbreaker, gaining the award, and killing your spren making it a shardblade.
+Once you are a Knight Radiant you must uphold your oaths or you may lose access to your powers. The following actions will render you an oathbreaker, gaining the award, and killing your spren making it a dead shardblade which anyone can use.
 
--Killing a villager
--Killing the wandering trader
+Killing a villager
+
+Killing the wandering trader
 
 ## Exceptions
 
