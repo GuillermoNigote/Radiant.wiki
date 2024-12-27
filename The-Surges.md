@@ -9,14 +9,14 @@ Depending on which one you use, you will have some skills, but all of them will 
 ## Adhesion
 By right clicking you will make a block sticky. This will cause all entities that pass through that block to be stuck to it. As long as that block is sticky you will lose investiture until you end the effect, moving too far away or canceling the use of power.
 
-Accesed by:
+**Accesed by:**
 
 Windrunners
 
 ## Gravitation
 When you activate it you do not spend investiture if you are touching the ground. The moment you become airborne you will float weightlessly and begin to consume investiture. If you shift looking in one direction you will start moving in that direction. If you run while flying you will go slower (to allow for maneuvering). While you have active power you are immune to fall damage. If you right click on an entity with an empty hand you will send it floating up.
 
-Accesed by:
+**Accesed by:**
 
 Windrunners
 
@@ -25,7 +25,7 @@ Skybreakers
 ## Division
 With right click you destroy blocks in exchange for a little investment. Blocks broken this way do not drop anything. With left click some blocks will change shape, for example the stone cracks. By right clicking on an entity you give the wither effect to that entity.
 
-Accesed by:
+**Accesed by:**
 
 Skybreakers 
 
@@ -34,7 +34,7 @@ Dustbringers
 ## Abrasion
 While active, it spends investiture. The player who has it active will slide across the surfaces as if they were all ice, additionally the blocks will be like stairs and can be climbed without jumping as if you were on a horse. Jumping maintains the momentum you carry allowing you to jump further. If you have division activated at the same time and shift, the blocks you pass through will be destroyed. If, on the other hand, you do the same with Progression activated, a bonemeal effect will occur in the blocks you pass through. Disable Bobbing in the settings if you don't want to get dizzy.
 
-Accesed by:
+**Accesed by:**
 
 Dustbringers
 
@@ -43,7 +43,7 @@ Edgedancers
 ## Progression
 If you right click on an entity you apply regeneration to it. While you have it active you cannot die and you spend investiture while you heal.
 
-Accesed by:
+**Accesed by:**
 
 Edgedancers
 
@@ -52,7 +52,7 @@ Truthwatchers
 ## Illumination
 If you shift right click you will create an illusion that makes all the mobs attack it and it will try to flee from them, moving too far away from the illusion, running out of investiture or stopping using the surge will cause the illusion to dissipate. The illusion consumes experience while it is active. The lighting also allows you to dress up as creepers, spiders, and animals. If you shift and right click on one of these mobs you will become invisible and control one of them, consuming experience. To cancel the illusory disguise you just have to shift and activate the lighting surge again. Finally you can make illusory blocks, if you left shift click on a block with the active power you will receive the illusory version of that block. You can place it in exchange for experience and it will be a block without a hitbox. If you deactivate lighting you will lose the illusory blocks from your inventory.
 
-Accesed
+**Accesed by:**
 
 Truthwatchers
 
@@ -61,7 +61,7 @@ Lightweavers
 ## Transformation
 The transformation only has one interaction. If you left shift click with the surge active you will choose the type of block you are going to change and where the change starts from. From that point until you right click on a block, a cube will be created where you will change the selected block for the essence that you choose in the GUI that appears. You will lose investiture depending on the number of blocks you change.
 
-Accesed by:
+**Accesed by:**
 
 Lightweavers
 
@@ -70,7 +70,7 @@ Elsecallers
 ## Transportation
 Transportation has two uses. If you shift while using it, you consume investiture and overlay the cognitive world, allowing you to see the entities around you through walls. The other is to change dimensions by left clicking in the air with your empty hand, in exchange for 30 levels you will go to the cognitive world of Minecraft (the End) and from the cognitive world to the overworld. Be careful not to fall into the void :)
 
-Accesed by:
+**Accesed by:**
 
 Elsecallers
 
@@ -79,7 +79,7 @@ Willshapers
 ## Cohesion
 The transformation only has one interaction. If you left shift click with the surge active you will choose the type of block you are going to change and where the change starts from. From that point until you right click on a block, a cube will be created where you will change the selected block for the essence that you choose in the GUI that appears. You will lose investiture depending on the number of blocks you change.
 
-Accesed by:
+**Accesed by:**
 
 Willshapers
 
@@ -88,6 +88,6 @@ Stonewards
 ## Tension
 The transformation only has one interaction. If you left shift click with the surge active you will choose the type of block you are going to change and where the change starts from. From that point until you right click on a block, a cube will be created where you will change the selected block for the essence that you choose in the GUI that appears. You will lose investiture depending on the number of blocks you change.
 
-Accesed by:
+**Accesed by:**
 
 Stonewards
