@@ -2,22 +2,25 @@
 
 ## Joining the Knights Radiants
 
-Existen tres maneras de unirse a los Caballeros radiantes:
+There are three ways to join the Knights Radiant:
 
 ### 1- First Ideal
 
-Si el jugador escribe por chat el primer ideal
+Writing the first ideal on chat:
 
 	Life before death, strength before weakness, journey before destination
 
-Se unirá a una orden aleatoria de caballeros radiantes. Spawneará su spren, se le añadirá al equipo correspondiente a esa orden y ganará el logro del primer Ideal.
+Using this method the player will join a random order of Knights Radiant, with its corresponding spren.
 
-Si el jugador desea unirse a una orden en concreto se deberán usar alguno de los otros dos métodos.
+If the player wishes to join a specific order, one of the other two methods must be used:
+
+-Swearing the second Ideal
+-Being a Squire of an specific Order
 
 ### 2 - Second Ideal
 
-Si el jugador jura directamente el segundo ideal de una orden en concreto se unirá a dicha orden directamente ganando las recompensas tanto del segundo como del primer ideal.
+If the player directly swears the second ideal of a specific order, he will join said order directly, earning the rewards of both the second and first ideal at the same time.
 
 ### 3 - Squireship
 
-Si un jugador que no pertenece a ninguna orden hace shift y es clicado por otro jugador que no hace shift que si pertenece a una orden. El jurado será nombrado escudero de esa orden y cuando jure el primer ideal siempre se unirá a la orden de la que es escudero.
+If a player who does not belong to any order and is shifting is right clicked by another player who does belong to an order with an empty hand. The shifting player will become a squire of that order and when they swear the first ideal they will always join the same order of which they are a squire.
