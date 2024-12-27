@@ -1,5 +1,11 @@
 # Wiki
 
-Este mod añade los caballeros radiantes de la saga del archivo de las tormentas a Minecraft del autor Brandon Sanderson.
+This mod adds the Knights Radiant from the Stormlight Archive by Brandon Sanderson to Minecraft.
 
-## 
+## Spoilers
+
+This mod conteins spoilers of The Stormlight Archive up until Wind and Truth. DO NOT PLAY IT IF YOU DONT WANT SPOILERS
+
+## Philosophy
+
+This mod puts the player on the shoes of a radiant worldhopper visiting the planetary system of minecraft. As such you dont use Stormlight, but the investiture present in the system (Experience Orbs).
