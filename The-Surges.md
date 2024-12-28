@@ -86,7 +86,7 @@ Willshapers
 Stonewards
 
 ## Tension
-The transformation only has one interaction. If you left shift click with the surge active you will choose the type of block you are going to change and where the change starts from. From that point until you right click on a block, a cube will be created where you will change the selected block for the essence that you choose in the GUI that appears. You will lose investiture depending on the number of blocks you change.
+The tension surge lets a player make any tool or armor as durable and efficient as netherite, with one limitation, you  can only use tension on unenchanted tools or armor as investiture resists investiture. By right clicking any tool you infuse it with the tension surge until you right click it again or stop using the tension surge. Any equiped armor is automatically infused. 
 
 **Accesed by:**
 
