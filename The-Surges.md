@@ -32,7 +32,7 @@ Skybreakers
 Dustbringers
 
 ## Abrasion
-While active, it spends investiture. The player who has it active will slide across the surfaces as if they were all ice, additionally the blocks will be like stairs and can be climbed without jumping as if you were on a horse. Jumping maintains the momentum you carry allowing you to jump further. If you have division activated at the same time and shift, the blocks you pass through will be destroyed. If, on the other hand, you do the same with Progression activated, a bonemeal effect will occur in the blocks you pass through. Disable Bobbing in the settings if you don't want to get dizzy.
+While active, it spends investiture. The player who has it active will slide across the surfaces as if they were on ice, additionally the blocks will be like stairs and can be climbed without jumping as if you were on a horse. Jumping maintains the momentum you carry allowing you to jump further. If you have division activated at the same time and shift, the blocks you pass through will be destroyed. If, on the other hand, you do the same with Progression activated, a bonemeal effect will occur in the blocks you pass through. Disable Bobbing in the settings if you don't want to get dizzy.
 
 **Accesed by:**
 
@@ -41,7 +41,7 @@ Dustbringers
 Edgedancers
 
 ## Progression
-If you right click on an entity you apply regeneration to it. While you have it active you cannot die and you spend investiture while you heal.
+If you right click on an entity you apply regeneration to it. While you have it active you cannot die and you spend investiture while you heal. Right clicking a block applys bonemeal to it.
 
 **Accesed by:**
 
@@ -50,7 +50,7 @@ Edgedancers
 Truthwatchers
 
 ## Illumination
-If you shift right click you will create an illusion that makes all the mobs attack it and it will try to flee from them, moving too far away from the illusion, running out of investiture or stopping using the surge will cause the illusion to dissipate. The illusion consumes experience while it is active. The lighting also allows you to dress up as creepers, spiders, and animals. If you shift and right click on one of these mobs you will become invisible and control one of them, consuming experience. To cancel the illusory disguise you just have to shift and activate the lighting surge again. Finally you can make illusory blocks, if you left shift click on a block with the active power you will receive the illusory version of that block. You can place it in exchange for experience and it will be a block without a hitbox. If you deactivate lighting you will lose the illusory blocks from your inventory.
+If you shift right click you will create an illusion that makes all the mobs attack it and it will try to flee from them, moving too far away from the illusion, running out of investiture or stopping using the surge will cause the illusion to dissipate. The illusion consumes experience while it is active. The surge also allows you to dress up as creepers, spiders, and animals. If you shift and right click on one of these mobs you will become invisible and control one of them, consuming experience. To cancel the illusory disguise you just have to shift and activate the lighting surge again. Finally you can make illusory blocks, if you left shift click on a block with the active power you will receive the illusory version of that block. You can place it in exchange for experience and it will be a block without a hitbox that stays where you put it. If you deactivate illumination you will lose the illusory blocks from your inventory.
 
 **Accesed by:**
 
@@ -59,7 +59,7 @@ Truthwatchers
 Lightweavers
 
 ## Transformation
-The transformation only has one interaction. If you left shift click with the surge active you will choose the type of block you are going to change and where the change starts from. From that point until you right click on a block, a cube will be created where you will change the selected block for the essence that you choose in the GUI that appears. You will lose investiture depending on the number of blocks you change.
+The transformation surge only has one interaction. If you left click while shifting with the surge active you will choose the type of block you are going to change and where the change starts from. From that point until you right click on a block, a cube will be created where you will change the selected block for the essence that you choose in the GUI that appears. You will lose investiture depending on the number of blocks you change.
 
 **Accesed by:**
 
@@ -77,7 +77,7 @@ Elsecallers
 Willshapers
 
 ## Cohesion
-The transformation only has one interaction. If you left shift click with the surge active you will choose the type of block you are going to change and where the change starts from. From that point until you right click on a block, a cube will be created where you will change the selected block for the essence that you choose in the GUI that appears. You will lose investiture depending on the number of blocks you change.
+This surge allows the player to transform stone on a liquid a swim throught it. After a few seconds have passed if there isnt a player using the sureg nearby the blocks will solidify again. To use this interaction you can either shift making the block bellow you a liquid (if its a stone) or directly by right clicking a block. Cohesion also lets a player mine without tools, if you left click in any vanilla ore you will get its contains and let behind the block clean.
 
 **Accesed by:**
 
