@@ -8,7 +8,7 @@ Of the ten orders of radiant knights, 9 have been implemented, all except the Bo
 ### Third Ideal
 	Hero of the Village
 
-	Totem of Undying
+	Postmortal
 ### Surges
 	Adesion
 
@@ -19,9 +19,9 @@ Of the ten orders of radiant knights, 9 have been implemented, all except the Bo
 ### Second Ideal
 	I will seek order
 ### Third Ideal
-	Trade
+	What a Deal!
 
-	Respawn Dragon
+	The End... Again...
 ### Surges
 	Gravitation
 
@@ -32,11 +32,11 @@ Of the ten orders of radiant knights, 9 have been implemented, all except the Bo
 ### Second Ideal
 	I will seek self-mastery
 ### Third Ideal
-	Explorar el Nether
+	Hot Tourist Destinations
 
-	Explorar el Overworld
+	Adventuring Time
 
-	Fall from world heigt
+	Caves and Cliffs
 
 	Sneak 100
 ### Surges
@@ -49,11 +49,11 @@ Of the ten orders of radiant knights, 9 have been implemented, all except the Bo
 ### Second Ideal
 	I will remember
 ### Third Ideal
-	Archeology
+	Respecting the Remnants
 
-	Decorated pot
+	Careful Restoration
 
-	Cure zombie villager
+	Zombie Doctor
 ### Surges
 	Abrasion
 
@@ -64,11 +64,11 @@ Of the ten orders of radiant knights, 9 have been implemented, all except the Bo
 ### Second Ideal
 	I will seek truth
 ### Third Ideal
-	End city
+	The City at the End of the Game
 
-	It spreads
+	It Spreads
 
-	Eye spy
+	Eye Spy
 ### Surges
 	Progresion
 
@@ -98,9 +98,9 @@ I follow youtube tutorials for my builds
 ### Second Ideal
 	I will reach my potential
 ### Third Ideal
-	Netherite armor
+	Cover Me in Debris
 
-	Create a full beacon
+	Bring Home The Beacon
 ### Surges
 	Transformation
 
@@ -111,7 +111,7 @@ I follow youtube tutorials for my builds
 ### Second Ideal
 	I will seek freedom
 ### Third Ideal
-	Free the end
+	Free the End
 
 	Hero of the Village
 ### Surges
@@ -124,9 +124,9 @@ I follow youtube tutorials for my builds
 ### Second Ideal
 	I will be there when I'm needed
 ### Third Ideal
-	Protect villager with lighning rod
+	Surge Protector
 
-	Summon Iron golem
+	Hired Help
 
 	Hero of the Village
 ### Surges
