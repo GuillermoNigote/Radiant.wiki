@@ -3,53 +3,35 @@
 Of the ten orders of radiant knights, 9 have been implemented, all except the Bondsmiths. Below your specific ideals and spren.
 
 ## Order of Windrunners
-Second Ideal
+### Second Ideal
 	I will protect those who cannot protect themselves
-Third Ideal
-
+### Third Ideal
 	Hero of the Village
 
 	Totem of Undying
-
-Surges
-
+### Surges
 	Adesion
 
 	Gravitation
-
-Spren
-
+### Spren
 	Honorspren
-
 ## Order of Skybreakers
-
-Second Ideal
-
+### Second Ideal
 	I will seek order
-
-Third Ideal
-
+### Third Ideal
 	Trade
 
 	Respawn Dragon
-
-Surges
-
+### Surges
 	Gravitation
 
 	Division
-
-Spren
-
+### Spren
 	Higspren
-
 ## Order of Dustbringers
-Second Ideal
-
+### Second Ideal
 	I will seek self-mastery
-
-Third Ideal
-
+### Third Ideal
 	Explorar el Nether
 
 	Explorar el Overworld
@@ -57,70 +39,46 @@ Third Ideal
 	Fall from world heigt
 
 	Sneak 100
-
-Surges
+### Surges
 	Division
 
 	Abrasion
-
-Spren
-
+### Spren
 	Ashpren
-
 ## Order of Edgedancers
-Second Ideal
-
+### Second Ideal
 	I will remember
-
-Third Ideal
-
+### Third Ideal
 	Archeology
 
 	Decorated pot
 
 	Cure zombie villager
-
-Surges
-
+### Surges
 	Abrasion
 
 	Progresion
-
-Spren
-
+### Spren
 	Cultivationspren
-
 ## Order of Truthwatchers
-Second Ideal
-
+### Second Ideal
 	I will seek truth
-
-Third Ideal
-
+### Third Ideal
 	End city
 
 	It spreads
 
 	Eye spy
-
-Surges
-
+### Surges
 	Progresion
 
 	Illumination
-
-Spren
-
+### Spren
 	Mistspren
-
 ## Order of Lightweavers
-
-Second Ideal
-
+### Second Ideal
 	I will speak my truth
-
-Third Ideal
-
+### Third Ideal
 The lightweavers are a particular order, they dont swear oaths, they speak truths, so you dont need to complete an advancement, but be careful some truths are better left unspoken...
 
 I am bad at pvp
@@ -130,80 +88,51 @@ I killed the wandering trader for his lamas
 I dont like mining
 
 I follow youtube tutorials for my builds
-
-Surges
-
+### Surges
 	Illumination
 
 	Transformation
-
-Spren
-
+### Spren
 	Criptics
-
 ## Order of Elsecallers
-
-Second Ideal
-
+### Second Ideal
 	I will reach my potential
-
-Third Ideal
-
+### Third Ideal
 	Netherite armor
 
 	Create a full beacon
-
-Surges
-
+### Surges
 	Transformation
 
 	Transportation
-
-Spren
-
+### Spren
 	Inkspren
-
 ## Order of Willshapers
-Second Ideal
-
+### Second Ideal
 	I will seek freedom
-
-Third Ideal
-
+### Third Ideal
 	Free the end
 
 	Hero of the Village
-
-Surges
-
+### Surges
 	Transportation
 
 	Cohesion
-
-Spren
-
+### Spren
 	Lightspren
-
 ## Order of Stonewards
-
-Second Ideal
-
+### Second Ideal
 	I will be there when I'm needed
-
-Third Ideal
-
+### Third Ideal
 	Protect villager with lighning rod
 
 	Summon Iron golem
 
 	Hero of the Village
-
-Surges
-
+### Surges
 	Cohesion
 
 	Tension
 
-Spren
-
+### Spren
 	Peakspren
