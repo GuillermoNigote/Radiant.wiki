@@ -1,6 +1,6 @@
 # Radiant Orders
 
-De las diez órdenes de caballeros radiantes se han implementado 9, todas menos los Bondsmith. A continuación sus ideales específicos y spren.
+Of the ten orders of radiant knights, 9 have been implemented, all except the Bondsmiths. Below your specific ideals and spren.
 
 ## Order of Windrunners
 Second Ideal
@@ -10,16 +10,19 @@ Third Ideal
 	Hero of the Village
 
 	Totem of Undying
+
 Surges
 
 	Adesion
 
 	Gravitation
+
 Spren
 
 	Honorspren
 
 ## Order of Skybreakers
+
 Second Ideal
 
 	I will seek order
@@ -68,6 +71,7 @@ Spren
 Second Ideal
 
 	I will remember
+
 Third Ideal
 
 	Archeology
