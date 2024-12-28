@@ -6,6 +6,8 @@ Of the ten orders of radiant knights, 9 have been implemented, all except the Bo
 ### Second Ideal
 	I will protect those who cannot protect themselves
 ### Third Ideal
+The Third Ideal of the Windrunners is achieved by the following advancements:
+
 	Hero of the Village
 
 	Postmortal
@@ -19,6 +21,8 @@ Of the ten orders of radiant knights, 9 have been implemented, all except the Bo
 ### Second Ideal
 	I will seek order
 ### Third Ideal
+The Third Ideal of the Skybreakers is achieved by the following advancements:
+
 	What a Deal!
 
 	The End... Again...
@@ -32,6 +36,8 @@ Of the ten orders of radiant knights, 9 have been implemented, all except the Bo
 ### Second Ideal
 	I will seek self-mastery
 ### Third Ideal
+The Third Ideal of the Dustbringers is achieved by the following advancements:
+
 	Hot Tourist Destinations
 
 	Adventuring Time
@@ -49,6 +55,8 @@ Of the ten orders of radiant knights, 9 have been implemented, all except the Bo
 ### Second Ideal
 	I will remember
 ### Third Ideal
+The Third Ideal of the Edgedancers is achieved by the following advancements:
+
 	Respecting the Remnants
 
 	Careful Restoration
@@ -64,6 +72,8 @@ Of the ten orders of radiant knights, 9 have been implemented, all except the Bo
 ### Second Ideal
 	I will seek truth
 ### Third Ideal
+The Third Ideal of the Truthwatchers is achieved by the following advancements:
+
 	The City at the End of the Game
 
 	It Spreads
@@ -79,7 +89,7 @@ Of the ten orders of radiant knights, 9 have been implemented, all except the Bo
 ### Second Ideal
 	I will speak my truth
 ### Third Ideal
-The lightweavers are a particular order, they dont swear oaths, they speak truths, so you dont need to complete an advancement, but be careful some truths are better left unspoken...
+The Lightweavers are a particular order, they dont swear oaths, they speak truths, so you dont need to complete an advancement, but be careful some truths are better left unspoken...
 
 I am bad at pvp
 
@@ -98,6 +108,8 @@ I follow youtube tutorials for my builds
 ### Second Ideal
 	I will reach my potential
 ### Third Ideal
+The Third Ideal of the Elsecallers is achieved by the following advancements:
+
 	Cover Me in Debris
 
 	Bring Home The Beacon
@@ -111,6 +123,8 @@ I follow youtube tutorials for my builds
 ### Second Ideal
 	I will seek freedom
 ### Third Ideal
+The Third Ideal of the Willshapers is achieved by the following advancements:
+
 	Free the End
 
 	Hero of the Village
@@ -124,6 +138,8 @@ I follow youtube tutorials for my builds
 ### Second Ideal
 	I will be there when I'm needed
 ### Third Ideal
+The Third Ideal of the Stonewards is achieved by the following advancements:
+
 	Surge Protector
 
 	Hired Help
