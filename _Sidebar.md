@@ -4,6 +4,6 @@
 * ### [Broken Oaths](https://github.com/GuillermoNigote/Radiant/wiki/Broken-Oaths)
 ## [The Orders](https://github.com/GuillermoNigote/Radiant/wiki/The-Orders)
 
-* ### [Windrunners](https://github.com/GuillermoNigote/Radiant/wiki/Windrunners)
-* ### Skybreakers
+* [Windrunners](https://github.com/GuillermoNigote/Radiant/wiki/Windrunners)
+* [Skybreakers](https://github.com/GuillermoNigote/Radiant/wiki/Skybreakers)
 ## [The Surges](https://github.com/GuillermoNigote/Radiant/wiki/The-Surges)
