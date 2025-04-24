@@ -2,7 +2,7 @@
 
 This mod adds the Knights Radiant from the Stormlight Archive by Brandon Sanderson to Minecraft.
 
-## Spoilers
+## **_SPOILERS_**
 
 This mod conteins spoilers of The Stormlight Archive up to Wind and Truth. DO NOT PLAY IT IF YOU DONT WANT SPOILERS
 
