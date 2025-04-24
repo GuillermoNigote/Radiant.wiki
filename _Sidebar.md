@@ -3,6 +3,7 @@
 ## [Journey](https://github.com/GuillermoNigote/Radiant/wiki/Journey)
 * [Broken Oaths](https://github.com/GuillermoNigote/Radiant/wiki/Broken-Oaths)
 * [Gems](https://github.com/GuillermoNigote/Radiant/wiki/Gems)
+* ![https://github.com/GuillermoNigote/Radiant/wiki/Glyphs](Glyphs)
 ## [The Orders](https://github.com/GuillermoNigote/Radiant/wiki/The-Orders)
 
 * [Windrunners](https://github.com/GuillermoNigote/Radiant/wiki/Windrunners)
