@@ -8,7 +8,7 @@ The second ideal is exclusive to each order, you may speak it any time you want,
 
 The third Ideal usually grants you access to your radiant blade, but is not as simple as saying a few words to swear it you must complete an advancement which alings with your order Ideals.
 
-Radiant blades can be summoned by cliking q with an empty hand and are discarded by dropping them from the player inventory. They instakill any uninvested mob, unless they are equiped with any type of enchanted or aluminum chestplate.
+Radiant blades can be summoned by clicing Q with an empty hand and are discarded by dropping them from the player inventory. They instakill any uninvested mob, unless they are equiped with any type of enchanted or aluminum chestplate.
 
 Some investede mobs are:
 
@@ -30,7 +30,7 @@ The fourth ideal grants a radiant access to their shardplate. When equiped shard
 * Player jumps up to two blocks when walking and jumps in the direction their are looking when sprinting
 * Player movement speed increased
 
-If the player wants to summon their shardplate they can at anytime by shifting two times quickly if they wish to discard it they just have to do the same with the shardplate on.
+If the player wants to summon their shardplate they can at anytime by quickly tapping shift two times. If they wish to discard it they just have to do the same with the shardplate on.
 
 ## The Fith Ideal
 Currently not in the mod, and not under development. The benefits of this ideal are currently unknow in the books.
