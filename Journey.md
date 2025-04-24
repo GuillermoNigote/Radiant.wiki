@@ -18,7 +18,7 @@ Some investede mobs are:
 -Endermen
 
 ## The Fourth Ideal
-The fourth ideal grants a radiant access to their shardplate. When equiped shardplate makes the player two and a half blocks tall. And gives them the following boost:
+The fourth ideal grants a radiant access to their shardplate. As with the Third Ideal is not as simple as saying a few words and the player also must complete an advancement (this time more challenging) that alings with its order Ideals. And gives them the following boost:
 
 * The player gets bigger growing to 2 and a half block of size
 * Atack damage increased by 2
