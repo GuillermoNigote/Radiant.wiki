@@ -6,4 +6,11 @@
 
 * [Windrunners](https://github.com/GuillermoNigote/Radiant/wiki/Windrunners)
 * [Skybreakers](https://github.com/GuillermoNigote/Radiant/wiki/Skybreakers)
+* [Dustbringers](https://github.com/GuillermoNigote/Radiant/wiki/Dustbringers)
+* [Edgedancers](https://github.com/GuillermoNigote/Radiant/wiki/Edgedancers)
+* [Truthwatchers](https://github.com/GuillermoNigote/Radiant/wiki/Truthwatchers)
+* [Lightweavers](https://github.com/GuillermoNigote/Radiant/wiki/Lightweavers)
+* [Elsecallers](https://github.com/GuillermoNigote/Radiant/wiki/Elsecallers)
+* [Willshapers](https://github.com/GuillermoNigote/Radiant/wiki/Willshapers)
+* [Stonewards](https://github.com/GuillermoNigote/Radiant/wiki/Stonewards)
 ## [The Surges](https://github.com/GuillermoNigote/Radiant/wiki/The-Surges)
