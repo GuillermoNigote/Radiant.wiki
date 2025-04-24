@@ -13,6 +13,12 @@ I killed the wandering trader for his lamas
 I dont like mining
 
 I follow youtube tutorials for my builds
+### Fourth Ideal
+The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
+
+	Hero of the Village
+
+	Postmortal
 ### Surges
 	Illumination
 
