@@ -4,6 +4,7 @@
 * [Broken Oaths](https://github.com/GuillermoNigote/Radiant/wiki/Broken-Oaths)
 * [Gems](https://github.com/GuillermoNigote/Radiant/wiki/Gems)
 * [Glyphs](https://github.com/GuillermoNigote/Radiant/wiki/Glyphs)
+* [Aluminum](https://github.com/GuillermoNigote/Radiant/wiki/Aluminum)
 ## [The Orders](https://github.com/GuillermoNigote/Radiant/wiki/The-Orders)
 
 * [Windrunners](https://github.com/GuillermoNigote/Radiant/wiki/Windrunners)
