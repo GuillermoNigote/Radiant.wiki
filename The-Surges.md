@@ -34,6 +34,8 @@ Dustbringers
 ## Abrasion
 While active, it spends investiture. The player who has it active will slide across the surfaces as if they were on ice, additionally the blocks will be like stairs and can be climbed without jumping as if you were on a horse. Jumping maintains the momentum you carry allowing you to jump further. If you have division activated at the same time and shift, the blocks you pass through will be destroyed. If, on the other hand, you do the same with Progression activated, a bonemeal effect will occur in the blocks you pass through. Disable Bobbing in the settings if you don't want to get dizzy.
 
+Reverse-Abrasion can also be used to prevent fall damage. While the surge it's active, if you're falling and next to a block while you hold shift, you'll slide down the wall slowly, as if it were a honey block.
+
 **Accesed by:**
 
 Dustbringers
