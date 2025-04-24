@@ -18,8 +18,9 @@ The Fourth Ideal of the Windrunners is achieved by getting the following advance
 
 	Postmortal
 ### Surges
+![Cohession_glyph](https://github.com/user-attachments/assets/86d1de74-817b-4939-b5dc-7fafc151f778)
 	Cohesion
-
+![Tension_glyph](https://github.com/user-attachments/assets/de47fbe1-f1d8-498a-8ceb-e26e9d76bb08)
 	Tension
 
 ### Spren
