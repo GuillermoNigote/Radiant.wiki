@@ -9,6 +9,12 @@ The Third Ideal of the Windrunners is achieved by the following advancements:
 	Hero of the Village
 
 	Postmortal
+### Fourth Ideal
+The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
+
+	Hero of the Village
+
+	Postmortal
 ### Surges
 	Adesion
 
