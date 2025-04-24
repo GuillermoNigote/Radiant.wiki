@@ -17,6 +17,12 @@ The Third Ideal of the Truthwatchers is achieved by the following advancements:
 	It Spreads
 
 	Eye Spy
+### Fourth Ideal
+The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
+
+	Hero of the Village
+
+	Postmortal
 ### Surges
 	Progresion
 
