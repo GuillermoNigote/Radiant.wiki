@@ -1,4 +1,6 @@
 ## Order of Lightweavers
+The Lightweaver Order does not follow a rigid system of oaths. Instead, they speak personal truths to progress on their path as Radiants. A series of generic truths have been added for the player to speak, and suggestions for additional truths are welcome.
+
 ### Second Ideal
 	I will speak my truth
 ### Third Ideal
