@@ -1,4 +1,6 @@
 ## Order of Windrunners
+All the oaths of the Windrunners are currently known, so no changes are expected following the release of the RPG in July.
+
 ### Second Ideal
 	I will protect those who cannot protect themselves
 ### Third Ideal
