@@ -4,7 +4,7 @@ To use the surges you need investiture (magic), in the world of Minecraft the in
 
 Each order has access to two surges, but they are all used the same, you must assign a button in the settings, when you press it you will receive a potion effect that symbolizes your use of the surge. And to use it you must have an empty hand and the surge effect active. 
 
-Depending on which one you use, you will have some skills, but all of them will drain your experience/investment until you run out of it, in which case you will lose the effect of the power. The surges and their effects are the following:
+Depending on which one you use, you will have diferent skills, but all of them will drain your experience/investment until you run out of it, in which case you will lose the effect of the power. The surges and their effects are the following:
 
 ## Adhesion
 By right clicking you will make a block sticky. This will cause all entities that pass through that block to be stuck to it. As long as that block is sticky you will lose investiture until you end the effect, moving too far away or canceling the use of power.
