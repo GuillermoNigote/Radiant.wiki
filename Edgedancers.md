@@ -17,6 +17,12 @@ The Third Ideal of the Edgedancers is achieved by the following advancements:
 	Careful Restoration
 
 	Zombie Doctor
+### Fourth Ideal
+The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
+
+	Hero of the Village
+
+	Postmortal
 ### Surges
 	Abrasion
 
