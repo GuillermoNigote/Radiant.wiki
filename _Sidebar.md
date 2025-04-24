@@ -5,6 +5,7 @@
 * [Gems](https://github.com/GuillermoNigote/Radiant/wiki/Gems)
 * [Glyphs](https://github.com/GuillermoNigote/Radiant/wiki/Glyphs)
 * [Aluminum](https://github.com/GuillermoNigote/Radiant/wiki/Aluminum)
+* [Paintings](https://github.com/GuillermoNigote/Radiant/wiki/Paintings)
 ## [The Orders](https://github.com/GuillermoNigote/Radiant/wiki/The-Orders)
 
 * [Windrunners](https://github.com/GuillermoNigote/Radiant/wiki/Windrunners)
