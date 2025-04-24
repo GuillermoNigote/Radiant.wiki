@@ -1,4 +1,6 @@
 ## Order of Stonewards
+The oaths of the Stonewards have already been fully revealed in a preview of the RPG, so no changes are expected after the official release in July.
+
 ### Second Ideal
 	I will be there when I'm needed
 ### Third Ideal
