@@ -15,6 +15,12 @@ The Third Ideal of the Elsecallers is achieved by the following advancements:
 	Cover Me in Debris
 
 	Bring Home The Beacon
+### Fourth Ideal
+The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
+
+	Hero of the Village
+
+	Postmortal
 ### Surges
 	Transformation
 
