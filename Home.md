@@ -4,7 +4,7 @@ This mod adds the Knights Radiant from the Stormlight Archive by Brandon Sanders
 
 ## Spoilers
 
-This mod conteins spoilers of The Stormlight Archive up until Wind and Truth. DO NOT PLAY IT IF YOU DONT WANT SPOILERS
+This mod conteins spoilers of The Stormlight Archive up to Wind and Truth. DO NOT PLAY IT IF YOU DONT WANT SPOILERS
 
 ## Philosophy
 
