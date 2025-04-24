@@ -19,6 +19,12 @@ The Third Ideal of the Dustbringers is achieved by the following advancements:
 	Caves and Cliffs
 
 	Sneak 100
+### Fourth Ideal
+The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
+
+	Hero of the Village
+
+	Postmortal
 ### Surges
 	Division
 
