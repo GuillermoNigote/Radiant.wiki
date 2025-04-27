@@ -12,19 +12,21 @@ Based on what has been seen of the Stonewards and Windrunners, the oaths general
 ### Third Ideal
 The Third Ideal of the Dustbringers is achieved by the following advancements:
 
-	Hot Tourist Destinations
-
-	Adventuring Time
-
-	Caves and Cliffs
+	Caves & Cliffs
 
 	Sneak 100
+
+	Oh Shiny
+
+	Voluntary Exile
 ### Fourth Ideal
-The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
+The Fourth Ideal of the Dustbringers is achieved by getting the following advancements:
 
-	Hero of the Village
+	Withering Heights
 
-	Postmortal
+	Over-Overkill
+
+	Free the End
 ### Surges
 	Division
 
