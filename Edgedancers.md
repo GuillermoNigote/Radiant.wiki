@@ -8,7 +8,7 @@ Based on what has been seen of the Stonewards and Windrunners, the oaths general
 1. Not living solely by and for the Order’s philosophy, but striving for balance
 
 ### Second Ideal
-	I will remember
+	I will remember those who have been forgotten
 ### Third Ideal
 The Third Ideal of the Edgedancers is achieved by the following advancements:
 
