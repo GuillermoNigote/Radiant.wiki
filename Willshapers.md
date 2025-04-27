@@ -16,11 +16,13 @@ The Third Ideal of the Willshapers is achieved by the following advancements:
 
 	Hero of the Village
 ### Fourth Ideal
-The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
+The Fourth Ideal of the Willshapers is achieved by getting the following advancements:
 
-	Hero of the Village
+	Remote Getaway
 
-	Postmortal
+	Adventuring Time
+
+	Hot Tourist Destinations
 ### Surges
 	Transportation
 
