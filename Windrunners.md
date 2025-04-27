@@ -10,11 +10,8 @@ The Third Ideal of the Windrunners is achieved by the following advancements:
 
 	Postmortal
 ### Fourth Ideal
-The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
+The Fourth Ideal of the Windrunners is achieved by getting killing a zombie villager once you have reached the Third Ideal.
 
-	Hero of the Village
-
-	Postmortal
 ### Surges
 	Adesion
 
