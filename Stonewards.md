@@ -2,7 +2,7 @@
 The oaths of the Stonewards have already been fully revealed in a preview of the RPG, so no changes are expected after the official release in July.
 
 ### Second Ideal
-	I will be there when I'm needed
+	I will step forward when others fall back
 ### Third Ideal
 The Third Ideal of the Stonewards is achieved by the following advancements:
 
