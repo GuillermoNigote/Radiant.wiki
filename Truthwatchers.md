@@ -12,17 +12,25 @@ Based on what has been seen of the Stonewards and Windrunners, the oaths general
 ### Third Ideal
 The Third Ideal of the Truthwatchers is achieved by the following advancements:
 
-	The City at the End of the Game
+	Those Were the Days
+
+	Eye Spy
 
 	It Spreads
 
-	Eye Spy
+	The Power of Books
+
+	Subspace Bubble
+
+	Revaulting
 ### Fourth Ideal
-The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
+The Fourth Ideal of the Truthwatchers is achieved by getting the following advancements:
 
-	Hero of the Village
+	Star Trader
 
-	Postmortal
+	Glow and Behold!
+
+	Careful Restoration
 ### Surges
 	Progresion
 
