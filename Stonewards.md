@@ -11,12 +11,16 @@ The Third Ideal of the Stonewards is achieved by the following advancements:
 	Hired Help
 
 	Hero of the Village
-### Fourth Ideal
-The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
 
-	Hero of the Village
+	Good as New
+### Fourth Ideal
+The Fourth Ideal of the Stonewards is achieved by getting the following advancements:
+
+	Cover Me in Debris
 
 	Postmortal
+
+	A Balanced Diet
 ### Surges
 	Cohesion
 
