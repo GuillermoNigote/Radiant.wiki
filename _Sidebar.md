@@ -17,4 +17,5 @@
 * [Elsecallers](https://github.com/GuillermoNigote/Radiant/wiki/Elsecallers)
 * [Willshapers](https://github.com/GuillermoNigote/Radiant/wiki/Willshapers)
 * [Stonewards](https://github.com/GuillermoNigote/Radiant/wiki/Stonewards)
+* [Unoathed](https://github.com/GuillermoNigote/Radiant/wiki/Unoathed)
 ## [The Surges](https://github.com/GuillermoNigote/Radiant/wiki/The-Surges)
