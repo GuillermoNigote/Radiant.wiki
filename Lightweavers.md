@@ -3,6 +3,8 @@ The Lightweaver Order does not follow a rigid system of oaths. Instead, they spe
 
 ### Second Ideal
 	I will speak my truth
+
+Because the Ideals of this Order are the least restrictive in terms of gameplay, a random cooldown has been set after each oath, which can last up to two hours.
 ### Third Ideal
 The Lightweavers are a particular order, they dont swear oaths, they speak truths, so you dont need to complete an advancement, but be careful some truths are better left unspoken...
 
