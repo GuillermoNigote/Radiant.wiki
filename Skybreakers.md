@@ -29,9 +29,7 @@ The player swears to follow the will of the nearest player when they swear this 
 ### Fourth Ideal
 The Fourth Ideal of the Skybreakers is achieved by getting the following advancements:
 
-	Hero of the Village
-
-	Postmortal
+	Free the End
 ### Surges
 	Gravitation
 
