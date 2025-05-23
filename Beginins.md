@@ -24,4 +24,4 @@ If the player directly swears the second ideal of a specific order, he will join
 
 ### 3 - Squireship
 
-If a player who does not belong to any order and is shifting when is right clicked by another player who does belong to an order with an empty hand. The shifting player will become a squire of that order and when they swear the first ideal they will always join the same order of which they are a squire. Squires have access to the surges as any normal radiant would
+If a player who does not belong to any order and is shifting when is right clicked by another player who does belong to an order (and is at least of The Third Ideal) with an empty hand. The shifting player will become a squire of that order and when they swear the first ideal they will always join the same order of which they are a squire. Squires have access to the surges as any normal radiant would but they only can activate them if there is a full radiant near them (24 blocks around) when they do.
