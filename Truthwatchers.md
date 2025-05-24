@@ -12,6 +12,14 @@ Based on what has been seen of the Stonewards and Windrunners, the oaths general
 ### Third Ideal
 The Third Ideal of the Truthwatchers is achieved by the following advancements:
 
+	Star Trader
+
+	Glow and Behold!
+
+	Careful Restoration
+### Fourth Ideal
+The Fourth Ideal of the Truthwatchers is achieved by getting the following advancements:
+
 	Those Were the Days
 
 	Eye Spy
@@ -23,14 +31,6 @@ The Third Ideal of the Truthwatchers is achieved by the following advancements:
 	Subspace Bubble
 
 	Revaulting
-### Fourth Ideal
-The Fourth Ideal of the Truthwatchers is achieved by getting the following advancements:
-
-	Star Trader
-
-	Glow and Behold!
-
-	Careful Restoration
 ### Surges
 	Progresion
 
