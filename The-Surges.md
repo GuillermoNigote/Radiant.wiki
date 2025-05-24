@@ -14,7 +14,7 @@ By right clicking you will make a block sticky. This will cause all entities tha
 Windrunners
 
 ## Gravitation
-When you activate it you do not spend investiture if you are touching the ground. The moment you become airborne you will float weightlessly and begin to consume investiture. If you shift looking in one direction you will start moving in that direction. If you run while flying you will go slower (to allow for maneuvering). While you have active power you are immune to fall damage. If you right click on an entity with an empty hand you will send it floating up.
+When you activate it you do not spend investiture if you are touching the ground. The moment you become airborne you will float weightlessly and begin to consume investiture. If you shift looking in one direction you will start moving in that direction. If you run while flying you will go slower (to allow for maneuvering). Right clicking will make you stop moving but still float. While you have active power you are immune to fall damage. If you right click on an entity with an empty hand you will send it floating up. If you have Adhesion activated at the same time and some kind of item in your offhand you will be inmune to arrows. If you instead activate Division at the same time as Gravitation you will leave a burning trail behind you and set on fire entities near you (in a square cube with size 2).
 
 **Accesed by:**
 
@@ -23,7 +23,7 @@ Windrunners
 Skybreakers 
 
 ## Division
-With right click you destroy blocks in exchange for a little investment. Blocks broken this way do not drop anything. With left click some blocks will change shape, for example the stone cracks. By right clicking on an entity you give the wither effect to that entity.
+With left click you destroy blocks in exchange for a little investment. Blocks broken this way do not drop anything. With right click some blocks will change shape, for example the stone bricks turn into cracked stone bricks. By right clicking on an entity you give the wither effect to that entity.
 
 **Accesed by:**
 
@@ -32,7 +32,7 @@ Skybreakers
 Dustbringers
 
 ## Abrasion
-While active, it spends investiture. The player who has it active will slide across the surfaces as if they were on ice, additionally the blocks will be like stairs and can be climbed without jumping as if you were on a horse. Jumping maintains the momentum you carry allowing you to jump further. If you have division activated at the same time and shift, the blocks you pass through will be destroyed. If, on the other hand, you do the same with Progression activated, a bonemeal effect will occur in the blocks you pass through. Disable Bobbing in the settings if you don't want to get dizzy.
+While active, it spends investiture. The player who has it active will slide across the surfaces as if they were on ice, additionally the blocks will be like stairs and can be climbed without jumping as if you were on a horse. Jumping maintains the momentum you carry allowing you to jump further. If you have division activated at the same time and shift, the blocks you pass through will be destroyed. If, on the other hand, you do the same with Progression activated, a bonemeal effect will occur in the blocks you pass through. Disable Bobbing in the settings if you don't want to get dizzy. If you hit an entity with an empty hand while having the Abrasion effect active, that entity will gain an effect that makes it drop whatever they are holding in their main hand for 4 seconds.
 
 Reverse-Abrasion can also be used to prevent fall damage. While the surge it's active, if you're falling and next to a block while you hold shift, you'll slide down the wall slowly, as if it were a honey block.
 
@@ -88,7 +88,7 @@ Willshapers
 Stonewards
 
 ## Tension
-The tension surge lets a player make any tool or armor as durable and efficient as netherite, with one limitation, you  can only use tension on unenchanted tools or armor as investiture resists investiture. By right clicking any tool you infuse it with the tension surge until you right click it again or stop using the tension surge. Any equiped armor is automatically infused. 
+The tension surge lets a player make any tool or armor as durable and efficient as netherite, with one limitation, you  can only use tension on unenchanted tools, strings, leads or armor as investiture resists investiture. By right clicking any tool you infuse it with the tension surge durint two minutes reverting back to their previous state once they have passed. Any equiped armor is automatically infused. 
 
 **Accesed by:**
 
