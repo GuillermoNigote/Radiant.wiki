@@ -6,6 +6,7 @@
 * [Glyphs](https://github.com/GuillermoNigote/Radiant/wiki/Glyphs)
 * [Aluminum](https://github.com/GuillermoNigote/Radiant/wiki/Aluminum)
 * [Paintings](https://github.com/GuillermoNigote/Radiant/wiki/Paintings)
+* [Cognitive Realm](https://github.com/GuillermoNigote/Radiant/wiki/Cognitive-Realm)
 ## [The Orders](https://github.com/GuillermoNigote/Radiant/wiki/The-Orders)
 
 * [Windrunners](https://github.com/GuillermoNigote/Radiant/wiki/Windrunners)
