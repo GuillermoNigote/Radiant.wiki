@@ -1,20 +1,27 @@
 ## Order of Elsecallers
 As of today, not all the oaths of this Order are known. Therefore, to ensure all Orders have access to Shardblades and Shardplate, they have been extrapolated based on the general philosophy of the known oaths. Once they are officially revealed this July with the release of the RPG, the necessary adjustments will be made.
 
-Based on what has been seen of the Stonewards and Windrunners, the oaths generally follow the following philosophy (which has been used as the design principle):
-1. The same for everyone
-1. A promise to follow the general philosophy of the Order  
-1. Following the Order’s philosophy even when you don’t want to or it’s inconvenient  
-1. Not living solely by and for the Order’s philosophy, but striving for balance
+The Order of the Elsecallers is similar to that of the Lightweavers in that their oaths are somewhat different from the rest. They focus on reaching one’s full potential. To adapt this to gameplay, the player is given the option to choose an area to dedicate themselves to in order to progress through the oaths. In this way, the second oath involves choosing a specific area of focus; when the first achievement in that area is obtained, the third oath is reached, and when all relevant achievements are completed, the fourth oath is achieved. Below are the fields the player can choose from:
 
 ### Second Ideal
-	I will reach my potential
+	Collector -> I will fill my collection
+
+	Beekeeper -> I will become a master beekeeper
+
+	Smith -> I will become a master smith
+
+	Archer -> I will become a master archer
+
 ### Third Ideal
-The Third Ideal of the Elsecallers is achieved by the following advancements:
+The Third Ideal of the Elsecallers is achieved by the getting one of the following advancements:
 
-	Cover Me in Debris
+	Collector -> 
 
-	Bring Home The Beacon
+	Beekeeper -> 
+
+	Smith -> Suit up - Diamonds! - Cover Me with Diamonds - Hidden in the Depths - Cover Me in Debris - Crafting a New Look
+
+	Archer -> Arbalistic - Two Birds, One Arrow - Sniper Duel - Bullseye
 ### Fourth Ideal
 The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
 
