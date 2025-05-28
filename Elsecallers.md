@@ -15,7 +15,7 @@ The Order of the Elsecallers is similar to that of the Lightweavers in that thei
 ### Third Ideal
 The Third Ideal of the Elsecallers is achieved by the getting one of the following advancements:
 
-	Collector -> 
+	Collector -> With Our Powers Combined! - Smithing with Style - The Next Generation - Bring Home the Beacon - Smells Interesting - The Whole Pack - A Complete Catalogue - Sky's the Limit - A Throwaway Joke - Hidden in the Depths - Over-Overkill
 
 	Beekeeper -> Bee Our Guest - Sticky Situation - Wax On - Wax off - Total Beelocation
 
@@ -23,11 +23,15 @@ The Third Ideal of the Elsecallers is achieved by the getting one of the followi
 
 	Archer -> Arbalistic - Two Birds, One Arrow - Sniper Duel - Bullseye
 ### Fourth Ideal
-The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
+The Fourth Ideal of the Elsecallersis achieved by having all of the following advancements at the same time:
 
-	Hero of the Village
+	Collector -> With Our Powers Combined! - Smithing with Style - The Next Generation - Bring Home the Beacon - Smells Interesting - The Whole Pack - A Complete Catalogue - Sky's the Limit - A Throwaway Joke - Hidden in the Depths - Over-Overkill
 
-	Postmortal
+	Beekeeper -> Bee Our Guest - Sticky Situation - Wax On - Wax off - Total Beelocation
+
+	Smith -> Suit up - Diamonds! - Cover Me with Diamonds - Hidden in the Depths - Cover Me in Debris - Crafting a New Look
+
+	Archer -> Arbalistic - Two Birds, One Arrow - Sniper Duel - Bullseye
 ### Surges
 	Transformation
 
