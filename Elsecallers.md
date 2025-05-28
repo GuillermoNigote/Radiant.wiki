@@ -17,7 +17,7 @@ The Third Ideal of the Elsecallers is achieved by the getting one of the followi
 
 	Collector -> 
 
-	Beekeeper -> 
+	Beekeeper -> Bee Our Guest - Sticky Situation - Wax On - Wax off - Total Beelocation
 
 	Smith -> Suit up - Diamonds! - Cover Me with Diamonds - Hidden in the Depths - Cover Me in Debris - Crafting a New Look
 
