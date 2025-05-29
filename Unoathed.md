@@ -3,7 +3,7 @@ The Unoathed are a group that have formed a close relationship with deadeye spre
 
 ### How to become an Unoathed?
 
-In the mod, you can't join the Unoathed simply by speaking a few words. To join their ranks, you'll need a Dead Shardblade (obtained when a Radiant of at least the third ideal breaks their oaths). Once you have it, you must combine it on a crafting table with a gem (emerald, amethyst, or diamond) to obtain the bondable version of the Shardblade. After that, simply right-click the blade with at least 22 XP levels, and you will have joined the Unoathed. You’ll now be able to summon the blade just like a Radiant.
+In the mod, you can't join the Unoathed simply by speaking a few words. To join their ranks, you'll need a Dead Shardblade (obtained when a Radiant of at least the third ideal breaks their oaths). Once you have it, you must combine it on a crafting table with a gem (emerald, amethyst, or diamond) to obtain the bondable version of the Shardblade. After that, simply right-click the blade with at least 22 XP (you should be level 2 minimun), and you will have joined the Unoathed. You’ll now be able to summon the blade just like any Radiant would.
 
 ### Death as an Unoathed
 
