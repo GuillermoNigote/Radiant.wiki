@@ -16,7 +16,7 @@ I dont like mining
 
 I follow youtube tutorials for my builds
 
-This is just another two-week phase
+This is just another two-week minecraft phase
 ### Fourth Ideal
 The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
 
