@@ -15,6 +15,8 @@ I killed the wandering trader for his lamas
 I dont like mining
 
 I follow youtube tutorials for my builds
+
+This is just another two-week phase
 ### Fourth Ideal
 The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
 
