@@ -19,3 +19,6 @@ Once you are a Knight Radiant you must uphold your oaths or you will lose access
 ## Redemption
 
 Once you have broken the oaths of one of the orders you cannont rejoin said order ever again, But you may join any other of the Radiants Orders as long as you haven't broken their oaths in the past.
+
+But there are other paths beyond that of the Radiant. If you had reached at least the Third Ideal before breaking your oaths, your spren will become a "dead" Shardblade. This blade can be retrieved and later used to create an Unoathed.
+
