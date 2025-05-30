@@ -18,11 +18,15 @@ I follow youtube tutorials for my builds
 
 This is just another two-week minecraft phase
 ### Fourth Ideal
-The Fourth Ideal of the Windrunners is achieved by getting the following advancements:
+The Fourth Ideal of the Lightweavers is achieved by getting the following advancements that uncover a truth about yourself:
 
-	Hero of the Village
+	Two by Two
 
-	Postmortal
+	Very Very Frightening
+
+	Uneasy Alliance
+
+	A Furious Cocktail
 ### Surges
 	Illumination
 
