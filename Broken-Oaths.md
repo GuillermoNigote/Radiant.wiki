@@ -21,4 +21,4 @@ Breaking your oaths has increasing consequences depending on which Ideal you had
 
 ## Redemption
 
-Once you have broken the oaths of one of the orders you cannont rejoin said order ever again, But you may join any other of the Radiants Orders as long as you haven't broken their oaths in the past.
+Once you have broken the oaths of one of the orders you cannont rejoin said order ever again, But you may join any other of the Radiants Orders as long as you haven't broken their oaths in the past. Or maybe you prefer to not be shackle by the oaths of the radiant and use your shards freely as an ([Unoathed](https://github.com/GuillermoNigote/Radiant/wiki/Unoathed).
