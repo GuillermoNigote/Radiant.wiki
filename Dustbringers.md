@@ -8,7 +8,7 @@ Based on what has been seen of the Stonewards and Windrunners, the oaths general
 1. Not living solely by and for the Order’s philosophy, but striving for balance
 
 ### Second Ideal
-	I will seek self-mastery
+	To control my power, I will control myself
 ### Third Ideal
 The Third Ideal of the Dustbringers is achieved by the following advancements:
 
