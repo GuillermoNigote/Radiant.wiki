@@ -4,7 +4,7 @@ As of today, not all the oaths of this Order are known. Therefore, to ensure all
 Truthwatchers ideals are all canonical except for the fourth one, as seen in the last sneak peak of the RPG.
 
 ### Second Ideal
-	I will seek truth
+	I will seek truth wherever it is hidden
 ### Third Ideal
 The Third Ideal of the Truthwatchers is achieved by the following advancements:
 
