@@ -15,12 +15,16 @@ The Third Ideal of the Edgedancers is achieved by the following advancements:
 	Respecting the Remnants
 
 	Careful Restoration
+
+	Those Were the Days
+
+	Minecraft: Trial(s) Edition
+
+The Third Ideal of the Edgedancers can also be achieved by right-clicking on a nitwit villager with a Book and Quill once you have reached the Second Ideal.
 ### Fourth Ideal
 The Fourth Ideal of the Edgedancers is achieved by getting the following advancements:
 
-	Zombie Doctor
-
-	Planting the Past
+	Star Trader
 ### Surges
 	Abrasion
 
