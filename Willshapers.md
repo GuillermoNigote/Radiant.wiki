@@ -18,11 +18,11 @@ The Third Ideal of the Willshapers is achieved by the following advancements:
 ### Fourth Ideal
 The Fourth Ideal of the Willshapers is achieved by getting the following advancements:
 
-	Remote Getaway
+	Hired Help
 
-	Adventuring Time
+	Surge Protector
 
-	Hot Tourist Destinations
+	Beaconator
 ### Surges
 	Transportation
 
