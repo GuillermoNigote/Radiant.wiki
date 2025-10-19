@@ -16,15 +16,9 @@ The Third Ideal of the Truthwatchers is achieved by the following advancements:
 ### Fourth Ideal
 The Fourth Ideal of the Truthwatchers is achieved by getting the following advancements:
 
-	Those Were the Days
-
-	Eye Spy
+	The End
 
 	It Spreads
-
-	The Power of Books
-
-	Subspace Bubble
 
 	Revaulting
 ### Surges
